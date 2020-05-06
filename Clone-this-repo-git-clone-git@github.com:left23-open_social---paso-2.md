@@ -1,4 +1,5 @@
-Este es el segundo paso del How-to del readme.md
+Este es el segundo paso del [**how-to**](https://github.com/computadorescol
+/open_social_living_style_guide#how-to) del readme.md
 
 esta en cuaderno 21 , pagina 20181 a 2085 ..solved..!!
 
