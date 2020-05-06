@@ -1,7 +1,7 @@
 Clone this repo 
 
 
-`git clone git@github.com:left23/open_social_living_style_guide.git _demo_ `
+`git clone git@github.com:left23/open_social_living_style_guide.git demo `
 
 
 into your **/custom /theme** folder 
