@@ -1,3 +1,10 @@
+Este es el segundo paso del How-to del readme.md
+
+esta en cuaderno 21 , pagina 20181 a 2085 ..solved..!!
+
+
+
+
 Clone this repo 
 
 
