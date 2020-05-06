@@ -17,6 +17,33 @@ continuación escribo. y me tomó 2 dias.
 
 cuando hice el git clone  me dió un error : 
 
-" repository doesnt exists "..fui a github.com/left23 y ya no está el repo.
+" repository doesn't exists "..fui a github.com/left23 y ya no está el repo.
 
-entoncs pensé hasta aqui llegaron las buenas intenciones..
+entonces pensé hasta aqui llegaron las buenas intenciones..
+
+pensé :
+
+el repo desde donde se va a clonar es de hace 2 años puede que hayan ocurrido algunas cosas asi :
+
+a- se incluyó el style_guide en socialbase en la ultima update.
+
+b- cambiaron la ruta a goalgorilla/opensocial_living_style_guide  porque alli veo que estan todos los
+
+files, incluyendo el gulpfile.js
+
+Entonces buscando info hallo el post www.code.i-harness.com/es/q/14455oe
+
+donde examina varias alternativas del error que esta vez es.."..fatal: no se pudo crear arbol de 
+
+trabajo. Permiso denegado "
+
+
+
+
+
+
+
+
+
+
+
