@@ -50,7 +50,7 @@ dice :
 
 guiandome por este post hice asi :
 
-en help.github.com/././authenticating with github
+en    https://help.github.com/././authenticating with github
 
 los pasos son :
 
@@ -60,7 +60,7 @@ en terminal escribir :
 
     `$ ls -al ~/.ssh`
 
-# Lists the files in your .ssh directory, if they exist
+**Lists the files in your .ssh directory**, if they exist
 
 Check the directory listing to see if you already have a public SSH key. By default, the filenames of 
 
@@ -74,7 +74,7 @@ the public keys are one of the following:
 
 luego de esto : 
 
-**Generating a new SSH key**
+### ****Generating a new SSH key****
 
     en Open Terminal.
 
@@ -126,9 +126,9 @@ current setup. When copying your key, don't add any newlines or whitespace.
 
       `$ sudo apt-get install xclip`
 
-# Downloads and installs xclip. 
+ **Downloads and installs xclip.** 
 
-$ `xclip -sel clip < ~/.ssh/id_rsa.pub`
+$ ``xclip -sel clip < ~/.ssh/id_rsa.pub``
 
 # Copies the contents of the id_rsa.pub file to your clipboard
 
@@ -148,7 +148,7 @@ For example, if you're using a personal Mac, you might call this key "Personal M
 
 Click Add SSH key. button. green.
 
-
+listo.
 
 
 
