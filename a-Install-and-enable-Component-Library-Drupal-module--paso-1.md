@@ -655,107 +655,198 @@ codeserver.dev.3c7a59bc-6093-4@codeserver.dev.3c7a59bc-6093-4153-a967-9858500a2c
 Everything up-to-date
 
 
-    pero , que pasa ?...que en Sublime  Text estoy en otra rama ..en edit-bootstrap1...ahi es donde estoy haciendo los cambios..
+    ### pero , que pasa ?...que en Sublime  Text estoy en otra rama ..en edit-bootstrap1...ahi es donde estoy haciendo los cambios..
 
   debo entonces hacer una merge desde edit-bootstrap1 a la rama MASTER que es la que yo cloné desde PANTHEON y 
 
     luego entonces si  hacer el GIT PUSH ORIGIN MASTER	.....
 
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ git branch
+
 * edit-bootstrap1
+
   master
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ git branch master
+
 fatal: Una rama llamada 'master' ya existe.
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ git checkout master
+
 Cambiado a rama 'master'
+
 Tu rama está actualizada con 'origin/master'.
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ git branch
+
   edit-bootstrap1
+
 * master
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ git merge edit-bootstrap1
+
 Actualizando eb1d0fd34..91a5f8b90
+
 Fast-forward
+
  web/modules/contrib/components/.gitignore          |   1 +
+
  web/modules/contrib/components/LICENSE.txt         | 339 +++++++++++++++++++++
+
  web/modules/contrib/components/components.info.yml |  10 +
+
  .../contrib/components/components.routing.yml      |   7 +
+
  .../contrib/components/components.services.yml     |  12 +
+
  .../config/install/components.settings.yml         |   1 +
+
  .../components/config/schema/components.schema.yml |   7 +
+
  .../components/src/Form/ComponentsSettingsForm.php |  66 ++++
+
  .../src/Template/Loader/ComponentLibraryLoader.php | 114 +++++++
+
  .../components/src/Template/TwigExtension.php      |  95 ++++++
+
  .../components/src/Template/TwigNodeTheme.php      |  36 +++
+
  .../src/Template/TwigThemeTokenParser.php          |  53 ++++
+
  .../components/asset-builds/css/admin-toolbar.css  |   8 +-
+
  .../components/asset-builds/css/ajax.css           |  20 +-
+
  .../components/asset-builds/css/badges.css         |  13 +-
+
  .../components/asset-builds/css/buttons.css        |  19 +-
+
  .../components/asset-builds/css/cards.css          |  31 +-
+
  .../components/asset-builds/css/ckeditor.css       |  18 +-
+
  .../components/asset-builds/css/comment.css        |   6 +-
+
  .../components/asset-builds/css/datepicker.css     |   2 +-
+
  .../components/asset-builds/css/dropdowns.css      |   6 +-
+
  .../components/asset-builds/css/fonts.css          |  12 +-
+
  .../components/asset-builds/css/forms.css          |  32 +-
+
  .../components/asset-builds/css/grid.css           | 154 +++-------
+
  .../components/asset-builds/css/hero.css           |  19 +-
+
  .../components/asset-builds/css/icons.css          |   2 +-
+
  .../components/asset-builds/css/input-groups.css   |   1 -
+
  .../components/asset-builds/css/labels.css         |   4 +-
+
  .../components/asset-builds/css/list-group.css     |   2 +-
+
  .../components/asset-builds/css/media.css          |  21 +-
+
  .../components/asset-builds/css/modals.css         |   5 -
+
  .../components/asset-builds/css/navbar.css         |  14 +-
+
  .../components/asset-builds/css/off-canvas.css     |  13 +-
+
  .../components/asset-builds/css/pagination.css     |   1 -
+
  .../components/asset-builds/css/preview.css        |   3 +-
+
  .../components/asset-builds/css/prism.css          |   1 -
+
  .../components/asset-builds/css/scaffolding.css    |   4 +-
+
  .../components/asset-builds/css/stream.css         |   1 -
+
  .../components/asset-builds/css/styleguide.css     |   2 -
+
  .../components/asset-builds/css/tabs.css           |  12 +-
+
  .../components/asset-builds/css/type.css           |   9 +-
+
  .../components/asset-builds/css/utilities.css      |   4 -
+
  .../components/asset-builds/css/waves.css          |  13 +-
+
  .../components/contrib/bootstrap/_variables.scss   |   2 +-
+
  .../socialbase/components/init/_variables.scss     |   2 +-
+
  .../open_social/themes/socialbase/gulpfile.js      |   2 +-
+
  .../open_social/themes/socialbase/package.json     |   2 +-
+
  web/themes/custom/consultas/consultas.info.yml     |  10 -
+
  web/themes/custom/consultas/consultas.theme        | 145 ---------
+
  49 files changed, 869 insertions(+), 487 deletions(-)
+
  create mode 100644 web/modules/contrib/components/.gitignore
+
  create mode 100644 web/modules/contrib/components/LICENSE.txt
+
  create mode 100644 web/modules/contrib/components/components.info.yml
+
  create mode 100644 web/modules/contrib/components/components.routing.yml
+
  create mode 100644 web/modules/contrib/components/components.services.yml
+
  create mode 100644 web/modules/contrib/components/config/install/components.settings.yml
+
  create mode 100644 web/modules/contrib/components/config/schema/components.schema.yml
+
  create mode 100644 web/modules/contrib/components/src/Form/ComponentsSettingsForm.php
+
  create mode 100644 web/modules/contrib/components/src/Template/Loader/ComponentLibraryLoader.php
+
  create mode 100644 web/modules/contrib/components/src/Template/TwigExtension.php
+
  create mode 100644 web/modules/contrib/components/src/Template/TwigNodeTheme.php
+
  create mode 100644 web/modules/contrib/components/src/Template/TwigThemeTokenParser.php
+
  delete mode 100644 web/themes/custom/consultas/consultas.info.yml
+
  delete mode 100644 web/themes/custom/consultas/consultas.theme
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ git push origin master
+
 codeserver.dev.3c7a59bc-6093-4@codeserver.dev.3c7a59bc-6093-4153-a967-9858500a2c10.drush.in's password: 
+
 Contando objetos: 74, listo.
+
 Delta compression using up to 8 threads.
+
 Comprimiendo objetos: 100% (67/67), listo.
+
 Escribiendo objetos: 100% (74/74), 14.86 KiB | 2.97 MiB/s, listo.
+
 Total 74 (delta 45), reused 0 (delta 0)
+
 To ssh://codeserver.dev.3c7a59bc-6093-4153-a967-9858500a2c10.drush.in:2222/~/repository.git
+
    eb1d0fd34..91a5f8b90  master -> master
+
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ 
 
 
-ahora si voy al browser , a l  dashboard y en el "commit log   " en  consultas ya aparece el commit  con el mensaje "
+ahora si voy al browser , a l  dashboard y en el "commit log   " en  consultas ya aparece el commit  
+
+con el mensaje "
 
    "subido el module componentes desde edit-bootstrap1   "  ..bien...
 
-        y ahora voy a mirar en el site consultas en browser  en menu EXTEND  , list ,  y aparece en : other 
+        y ahora voy a mirar en el site consultas en browser  en menu EXTEND  , list ,  y aparece en : 
+
+other 
 
      Other
 
@@ -770,10 +861,10 @@ ahora si voy al browser , a l  dashboard y en el "commit log   " en  consultas y
    fin
 
 
-con drupal copnsole tambien se puede instalar un module 
+con drupal console tambien se puede instalar un module 
   
 
-
+°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°
 
 
 
