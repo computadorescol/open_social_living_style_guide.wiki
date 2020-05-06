@@ -90,87 +90,248 @@ lun 04 may 2020 15:06:23 -05
 
 using Git para subir Module Components a Pantheon
 
-ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$ git commit -m " subido el module Components desde branch edit_bootstrap1"
+ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$   git commit -m " subido el module Components 
+
+desde branch edit_bootstrap1"
+
 En la rama edit-bootstrap1
+
 Cambios no rastreados para el commit:
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/admin-toolbar.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/ajax.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/badges.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/admin-toolbar.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/ajax.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/badges.css
 	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/buttons.css
 	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/cards.css
 	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/ckeditor.css
 	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/comment.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/datepicker.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/dropdowns.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/fonts.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/forms.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/grid.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/hero.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/icons.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/input-groups.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/labels.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/list-group.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/media.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/modals.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/navbar.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/off-canvas.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/pagination.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/preview.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/prism.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/scaffolding.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/stream.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/styleguide.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/tabs.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/type.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/utilities.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/waves.css
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/contrib/bootstrap/_variables.scss
-	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/init/_variables.scss
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/datepicker.css
+	
+modificado:   
+
+  web/profiles/contrib/open_social/themes/socialbase/components/asset-builds/css/dropdowns.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/fonts.css
+
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/forms.css
+
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/grid.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/hero.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/icons.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/input-groups.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/labels.css
+
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/list-group.css
+
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/media.css
+
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/modals.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/navbar.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/off-canvas.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/pagination.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/preview.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/prism.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/scaffolding.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/stream.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/styleguide.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/tabs.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/type.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/utilities.css
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/asset-builds
+
+/css/waves.css
+
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components/contrib/bootstrap
+
+/_variables.scss
+
+	modificado:     web/profiles/contrib/open_social/themes/socialbase/components
+
+/init/_variables.scss
+
 	modificado:     web/profiles/contrib/open_social/themes/socialbase/gulpfile.js
+
 	modificado:     web/profiles/contrib/open_social/themes/socialbase/package.json
+
 	borrado:        web/themes/custom/consultas/consultas.info.yml
+
 	borrado:        web/themes/custom/consultas/consultas.theme
 
 Archivos sin seguimiento:
+
 	.ddev/
+
+
 	master
+
 	web/index.sublime-workspace
+
 	web/modules/contrib/components/
+
 	web/modules/contrib/devel/kint/kint/view/themes/aante-light.css
+
 	web/modules/contrib/devel/kint/kint/view/themes/original.css
+
 	web/modules/contrib/devel/kint/kint/view/themes/solarized-dark.css
+
 	web/modules/contrib/devel/kint/kint/view/themes/solarized.css
 	web/modules/contrib/snippets/
+
 	web/modules/snippets/
+
 	web/profiles/contrib/open_social/src/style.scss
-	web/profiles/contrib/open_social/themes/socialbase/components/components/admin-toolbar/admin-toolbar.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/admin-toolbar/admin-
+
+toolbar.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/ajax/ajax.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/alerts/alerts.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/badges/badges.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/book/book.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/breadcrumbs/breadcrumbs.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/breadcrumbs
+
+/breadcrumbs.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/buttons/buttons.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/cards/cards.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/chips/chips.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/ckeditor/ckeditor.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/comment/comment.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/datepicker/datepicker.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/datepicker/timepicker.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/dropdowns/dropdowns.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/datepicker
+
+
+/datepicker.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/datepicker
+
+/timepicker.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/dropdowns
+
+/dropdowns.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/file/file.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/forms/forms.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/grid/grid.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/hero/hero.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/icons/icons.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/input-groups/input-groups.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/jumbotron/jumbotron.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/input-groups/input-
+
+groups.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/jumbotron
+
+/jumbotron.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/labels/labels.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/list-group/list-group.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/list-group/list-
+
+group.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/media/media.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/modals/modals.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/navbar/navbar.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/normalize/normalize.css
-	web/profiles/contrib/open_social/themes/socialbase/components/components/off-canvas/off-canvas.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/normalize
+
+/normalize.css
+
+	web/profiles/contrib/open_social/themes/socialbase/components/components/off-canvas/off-
+
+canvas.css
+
 	web/profiles/contrib/open_social/themes/socialbase/components/components/pagination/pagination.css
 	web/profiles/contrib/open_social/themes/socialbase/components/components/popovers/popovers.css
 	web/profiles/contrib/open_social/themes/socialbase/components/components/preview/preview.css
