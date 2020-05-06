@@ -63,6 +63,10 @@ y hago el merge
 
 es decir, junto lo que tiene la branch edit-bootstrap1 con lo de la branch **master**.
 
+y hago 
+
+       `**git push origin master**`
+
 ahora voy a Pantheon y en Commit logs   
 
 ya  aparece el " commit" 
