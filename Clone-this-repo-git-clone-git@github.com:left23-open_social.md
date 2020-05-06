@@ -98,21 +98,40 @@ luego de esto :
 
     > Enter same passphrase again: [Type passphrase again]
   
-aqui yo no puse niguna passphrase solo enter , es decir, quedó vació
+aqui yo no puse niguna passphrase solo enter , es decir, quedó vacio , sin clave.
 
 
-Adding your SSH key to the ssh-agent
+      Adding your SSH key to the ssh-agent
 
-Before adding a new SSH key to the ssh-agent to manage your keys, you should have checked for existing SSH keys and generated a new SSH key.
+Before adding a new SSH key to the ssh-agent to manage your keys, you should have checked for existing 
+
+SSH keys and generated a new SSH key.
 
     Start the ssh-agent in the background.
 
-    $ eval "$(ssh-agent -s)"
+    $ `eval "$(ssh-agent -s)"`
+       output
     > Agent pid 59566
 
     Add your SSH private key to the ssh-agent. If you created your key with a different name, or if you are adding an existing key that has a different name, replace id_rsa in the command with the name of your private key file.
 
     $ ssh-add ~/.ssh/id_rsa
+
+### Adding a new SSH key to your GitHub account
+
+  Copy the SSH key to your clipboard.
+
+If your SSH key file has a different name than the example code, modify the filename to match your current setup. When copying your key, don't add any newlines or whitespace.
+
+      `$ sudo apt-get install xclip`
+# Downloads and installs xclip. 
+
+$ `xclip -sel clip < ~/.ssh/id_rsa.pub`
+# Copies the contents of the id_rsa.pub file to your clipboard
+
+In the upper-right corner of any page, click your profile photo, then click **Settings**. 
+
+In the user settings sidebar, click **SSH and GPG keys**
 
 
 
