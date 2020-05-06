@@ -16,11 +16,20 @@ into your **/custom /theme** folder
 
 (*Note: the theme name **Demo**). 
 
-Set as **default** theme
+Set as **default** theme .
 
-Para realizar este paso que parecía fácil ya que es un clone de un file , me llevó a investigar lo que a 
 
-continuación escribo. y me tomó 2 dias.
+    _sinopsis_ (breve resumen)
+
+ante el error de  no existe repo , la solución fué crear la autehtication de ssh en github en mi cuenta 
+
+de computadorescol y luego hacer el comando git clone.
+
+
+
+Para realizar este paso que parecía fácil ya que es un clone de un file , me llevó a investigar lo que 
+
+a  continuación escribo. y me tomó 2 dias.
 
 cuando hice el git clone  me dió un error : 
 
