@@ -148,6 +148,36 @@ For example, if you're using a personal Mac, you might call this key "Personal M
 
 Click Add SSH key. button. green.
 
+el output es :+1: 
+           disco 40 - opensocial
+           6c:4c:3c......fe:83
+           addes  6 may 2020
+
+
+luego de esto, verificar o probar test la conection 
+
+en terminal escribo 
+
+ssh -T git@github.com
+
+output 
+
+hi computadorescol . you've succesfully authenticated.
+
+luego de estar registrado ya la authenticacion 
+
+cierro el teminal y vuelvo a abrirlo.
+
+en terminal intento de nuevo git clone
+
+voy al folder custom en la ruta
+
+consultas/web/themes/custom
+
+y escribo git clone git@github.com:left23/open_social_living_style_guide.git demo
+
+e inicia la descarga .  ok
+
 listo.
 
 
