@@ -121,17 +121,33 @@ SSH keys and generated a new SSH key.
 
   Copy the SSH key to your clipboard.
 
-If your SSH key file has a different name than the example code, modify the filename to match your current setup. When copying your key, don't add any newlines or whitespace.
+If your SSH key file has a different name than the example code, modify the filename to match your 
+current setup. When copying your key, don't add any newlines or whitespace.
 
       `$ sudo apt-get install xclip`
+
 # Downloads and installs xclip. 
 
 $ `xclip -sel clip < ~/.ssh/id_rsa.pub`
+
 # Copies the contents of the id_rsa.pub file to your clipboard
 
 In the upper-right corner of any page, click your profile photo, then click **Settings**. 
 
 In the user settings sidebar, click **SSH and GPG keys**
+
+                           Click New SSH key
+
+
+
+In the "Title" field, add a **descriptive** label for the new key. 
+
+For example, if you're using a personal Mac, you might call this key "Personal MacBook Air".
+
+**Paste** your key into the "Key" field. 
+
+Click Add SSH key. button. green.
+
 
 
 
