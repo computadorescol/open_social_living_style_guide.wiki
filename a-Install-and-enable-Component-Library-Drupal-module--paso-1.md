@@ -88,7 +88,10 @@ listo .
 
 lun 04 may 2020 15:06:23 -05 
 
-using Git para subir Module Components a Pantheon
+este es el archivo original de los outputs que devuelve el TERMINAL ante los comandos GIT..
+
+
+            using Git para subir Module Components a Pantheon
 
 ubuntu40@ubuntu40-Dell-System-XPS-L502X:~/consultas$   git commit -m " subido el module Components 
 
