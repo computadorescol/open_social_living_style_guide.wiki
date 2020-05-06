@@ -1,4 +1,4 @@
-este es el primer paso del How-to del Readme.md
+este es el primer paso del [**how-to**](https://github.com/computadorescol/open_social_living_style_guide#how-to) del Readme.md
 
 esta en cuaderno 21 paginas 2072 a 2074.
 
