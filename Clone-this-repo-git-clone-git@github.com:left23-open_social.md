@@ -80,17 +80,17 @@ luego de esto :
 
     Paste the text below, substituting in your GitHub email address.
 
-    $ ssh-keygen -t rsa -b 4096 -C "computadorescol@gmail.com"
+    `$ ssh-keygen -t rsa -b 4096 -C "computadorescol@gmail.com"`
 
     This creates a new ssh key, using the provided email as a label.
 
-    > Generating public/private rsa key pair.
+     **Generating public/private rsa key pair**.
 
     When you're prompted to "Enter a file in which to save the key," press Enter.
 
         This accepts the **default** file location.
 
-    > Enter a file in which to save the key (/home/you/.ssh/id_rsa): [Press enter]
+     Enter a file in which to save the key (/home/you/.ssh/id_rsa): [Press enter]
 
     At the prompt, type a secure passphrase. For more information, see "Working with SSH key passphrases".
 
@@ -117,7 +117,7 @@ SSH keys and generated a new SSH key.
 
     $ ssh-add ~/.ssh/id_rsa
 
-### Adding a new SSH key to your GitHub account
+ Adding a new SSH key to your GitHub account
 
   Copy the SSH key to your clipboard.
 
@@ -126,11 +126,11 @@ current setup. When copying your key, don't add any newlines or whitespace.
 
       `$ sudo apt-get install xclip`
 
- **Downloads and installs xclip.** 
+    **Downloads and installs xclip.**
 
 $ ``xclip -sel clip < ~/.ssh/id_rsa.pub``
 
-# Copies the contents of the id_rsa.pub file to your clipboard
+ **Copies the contents of the id_rsa.pub file to your clipboard**
 
 In the upper-right corner of any page, click your profile photo, then click **Settings**. 
 
@@ -149,32 +149,35 @@ For example, if you're using a personal Mac, you might call this key "Personal M
 Click Add SSH key. button. green.
 
 el output es :+1: 
-           disco 40 - opensocial
-           6c:4c:3c......fe:83
-           addes  6 may 2020
+              disco 40 - opensocial
+              6c:4c:3c......fe:83
+              added 6 may 2020  12 :20 pm
 
 
 luego de esto, verificar o probar test la conection 
 
 en terminal escribo 
 
-ssh -T git@github.com
+         `ssh -T git@github.com`
 
-output 
+output :+1:  
 
 hi computadorescol . you've succesfully authenticated.
 
 luego de estar registrado ya la authenticacion 
 
-cierro el teminal y vuelvo a abrirlo.
+**cierro el terminal y vuelvo a abrirlo.  este paso es clave.**
 
 en terminal intento de nuevo git clone
 
 voy al folder custom en la ruta
 
-consultas/web/themes/custom
+         consultas/web/themes/custom
 
-y escribo git clone git@github.com:left23/open_social_living_style_guide.git demo
+y escribo 
+
+
+`git clone git@github.com:left23/open_social_living_style_guide.git demo`
 
 e inicia la descarga .  ok
 
