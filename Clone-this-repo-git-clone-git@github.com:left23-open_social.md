@@ -31,11 +31,93 @@ b- cambiaron la ruta a goalgorilla/opensocial_living_style_guide  porque alli ve
 
 files, incluyendo el gulpfile.js
 
-Entonces buscando info hallo el post www.code.i-harness.com/es/q/14455oe
+Entonces buscando en duckduck  hallo el post www.code.i-harness.com/es/q/14455oe
 
 donde examina varias alternativas del error que esta vez es.."..fatal: no se pudo crear arbol de 
 
 trabajo. Permiso denegado "
+
+
+
+dice : 
+
+     Enfrenté el mismo problema con GitHub . Es fácil de resolver.
+
+    Genere una clave SSH en su computadora como se describe aquí: Generando claves SSH .
+    Inicie sesión en su cuenta GitHub : GitHub Login .
+    En su cuenta, agregue la clave SSH recién generada: las claves SSH de mi cuenta .
+    Intenta nuevamente git clone el proyecto. 
+
+guiandome por este post hice asi :
+
+en help.github.com/././authenticating with github
+
+los pasos son :
+
+verificar si tengo ssh keys ..
+
+en terminal escribir :  
+
+    `$ ls -al ~/.ssh`
+
+# Lists the files in your .ssh directory, if they exist
+
+Check the directory listing to see if you already have a public SSH key. By default, the filenames of 
+
+the public keys are one of the following:
+
+    id_rsa.pub
+
+    id_ecdsa.pub
+
+    id_ed25519.pub
+
+luego de esto : 
+
+**Generating a new SSH key**
+
+    en Open Terminal.
+
+    Paste the text below, substituting in your GitHub email address.
+
+    $ ssh-keygen -t rsa -b 4096 -C "computadorescol@gmail.com"
+
+    This creates a new ssh key, using the provided email as a label.
+
+    > Generating public/private rsa key pair.
+
+    When you're prompted to "Enter a file in which to save the key," press Enter.
+
+        This accepts the **default** file location.
+
+    > Enter a file in which to save the key (/home/you/.ssh/id_rsa): [Press enter]
+
+    At the prompt, type a secure passphrase. For more information, see "Working with SSH key passphrases".
+
+    > Enter passphrase (empty for no passphrase): [Type a passphrase]
+
+    > Enter same passphrase again: [Type passphrase again]
+  
+aqui yo no puse niguna passphrase solo enter , es decir, quedó vació
+
+
+Adding your SSH key to the ssh-agent
+
+Before adding a new SSH key to the ssh-agent to manage your keys, you should have checked for existing SSH keys and generated a new SSH key.
+
+    Start the ssh-agent in the background.
+
+    $ eval "$(ssh-agent -s)"
+    > Agent pid 59566
+
+    Add your SSH private key to the ssh-agent. If you created your key with a different name, or if you are adding an existing key that has a different name, replace id_rsa in the command with the name of your private key file.
+
+    $ ssh-add ~/.ssh/id_rsa
+
+
+
+
+
 
 
 
