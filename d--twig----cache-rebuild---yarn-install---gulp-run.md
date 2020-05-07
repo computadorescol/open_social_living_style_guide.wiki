@@ -34,11 +34,15 @@ en la ruta /html/sites/default
 en file      default.services.yml
 
    linea 39   twig.config 
+
    linea  58   debug :true 
+
    linea 67   auto-reload : true
+
    linea 78  cache : false
 
-y  en example.settings.local.php 
+
+y  en      file     example.settings.local.php 
 
   **duplicar**
 
@@ -56,7 +60,7 @@ el cache rebuild , hallé https://drupal.org/node/2598914.."disable d8 caching d
 
 ver pag 2035
 
-      ##** Working with **Gulp****
+     ##  Working with Gulp
 
     
 
@@ -64,7 +68,7 @@ primero ,   Install [yarn](https://yarnpkg.com/en/docs/install) at  https://yarn
 
   aqui voy a escribir mis notas de instalar YARN .
 
-  https://classic.yarnpkg.com/en/docs
+`    [yarn](https://classic.yarnpkg.com/en/docs)https://classic.yarnpkg.com/en/docs
 
 you must install yarn to use it.
 
