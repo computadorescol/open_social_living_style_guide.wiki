@@ -9,16 +9,18 @@ twig-drupal-filters @Kingdutch forked an existing package (a dependency of KSSNo
 
 incorporate the {% trans %} Drupal twig function.
 
- The package isn't being replaced correctly, despite 
+ The package isn't being replaced correctly, despite the resolution declaration in package .json. 
 
-the resolution declaration in package .json. You might notice the function folder isn't present after 
+You might notice the function folder isn't present after you run yarn install. 
 
-you run yarn install. I cloned it directly from here https://github.com/goalgorilla/twig-drupal-filters 
+I cloned it directly from here https://github.com/goalgorilla/twig-drupal-filters 
 
-into the node_modules folder.
+into the **node_modules** folder.
 
 lo que dice aqui es que hay un posible issue con la copia de un package que no aparece cuado se corre 
 
 YARN.
 
-y lo que hizo la autora del post fue , clocar directamente desde 
+y lo que hizo la autora del post fue , clonar directamente desde https://github.com/goalgorilla/twig-
+
+drupal-filters
