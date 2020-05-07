@@ -122,6 +122,8 @@ mi apunte ..  aqui es importante revisar mis notas de GULP , en cuaderno 19 pag.
 
 donde  para llenar el folder node_modules hay que correr GULP INIT . pag 1887.  y 1877.
 
+en pag. 1878  para corrrer GULP estar en el folder del proyecto , donde esta instalado GULP.
+
 y es alli donde va  estar el punto siguiente de  twig filter drupal package
 
 
