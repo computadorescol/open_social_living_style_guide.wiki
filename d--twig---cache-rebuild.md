@@ -1,1 +1,27 @@
-aaa
+Este es el tercer paso del how-to del readme.md
+
+esta en cuaderno 21 , pagina 2087  a 2085 ..
+
+
+en la ruta /html/sites/default
+
+en file default.services.yml
+
+linea 39   twig.config 
+
+   linea  58   debug :true 
+
+   linea 67   auto-reload : true
+
+   linea 78  cache : false
+
+y  en example.settings.local.php 
+
+  **duplicar**
+
+este file y quitar "example"
+
+queda asi :  settings.local.php   
+
+en folder /sites/default quedó.
+
