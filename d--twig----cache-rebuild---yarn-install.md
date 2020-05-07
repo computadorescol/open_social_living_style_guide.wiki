@@ -80,18 +80,15 @@ luego ,
   ahora el PATH  ,
 
 
-    Add this to your profile: **export PATH="$PATH:/opt/yarn-[version]/bin"** 
+    Add this to your profile: export PATH="$PATH:/opt/yarn-[version]/bin"
 
-    In the** terminal, log in and log out for **the changes to take effect
+    In the terminal, log in and log out for the changes to take effect
 
 para verificar si yarn esta funcionando 
 
          `yarn --version`
 
-
-
-
-    Install the **gulp-cli** tool globally. Normally, installing a Node.js globally is not recommended,
+Install the gulp-cli tool globally. Normally, installing a Node.js globally is not recommended,
 
  which is why both Gulp and Grunt have created wrapper commands that will allow you to run "gulp" or 
 
@@ -99,15 +96,15 @@ para verificar si yarn esta funcionando
 
 project. To install gulp's global wrapper, run:
 
-   ** npm install -g gulp-cli**
+    npm install -g gulp-cli
 
     The package.json file contains the versions of all the node packages you need. To install them run:
 
-    **yarn install**
+    yarn install
 
     Set the URL used to access the Drupal website under development. Edit your gulpfile.js file and change the options.drupalURL setting:
 
-    **options.drupalURL = 'http://localhost';**
+     options.drupalURL = 'http://localhost';
 
     There are different gulp tasks. What each gulp task does is described in the gulpfile with the task itself. To run a gulp task, type:
 
