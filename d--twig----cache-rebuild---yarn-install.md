@@ -1,4 +1,6 @@
-Este es el tercer paso del [how-to](https://github.com/computadorescol/open_social_living_style_guide#how-to) del readme.md
+Este es el tercer paso del [how-to](https://github.com/computadorescol
+
+/open_social_living_style_guide#how-to) del readme.md
 
 esta en cuaderno 21 , pagina 2087 a 2089 ..
 
@@ -29,7 +31,43 @@ y **save** en sublime text
 
 el cache rebuild , hallé https://drupal.org/node/2598914.."disable d8 caching during develop  "
 
-pag 2035
+pag 2035 , 
+
+       **getting started with your sub-theme**
+
+
+           Drupal settings
+
+**Before** you start theming there are a few things that might be convenient.
+
+ In      html/sites/default          there is a services.yml file. Make sure to set
+
+    twig.config -> debug: true           linea 58
+    twig.config -> auto_reload: true      linea 67
+    twig.config -> cache: false           linea  78
+
+Also in sites default you will find an example.settings.local.php file. Duplicate this file and remove the example part. After you have configured these files you need to rebuild the caches. This will speed up you development process.
+Working with Gulp
+
+    Install [install yarn](https://yarnpkg.com/en/docs/install), see their website for documentation
+
+    Install the gulp-cli tool globally. Normally, installing a Node.js globally is not recommended, which is why both Gulp and Grunt have created wrapper commands that will allow you to run "gulp" or "grunt" from anywhere, while using the local version of gulp or grunt that is installed in your project. To install gulp's global wrapper, run:
+
+    npm install -g gulp-cli
+
+    The package.json file contains the versions of all the node packages you need. To install them run:
+
+    yarn install
+
+    Set the URL used to access the Drupal website under development. Edit your gulpfile.js file and change the options.drupalURL setting:
+
+    options.drupalURL = 'http://localhost';
+
+    There are different gulp tasks. What each gulp task does is described in the gulpfile with the task itself. To run a gulp task, type:
+
+    gulp [taskname]
+
+
 
 
 
