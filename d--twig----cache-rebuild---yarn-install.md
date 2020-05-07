@@ -46,10 +46,15 @@ pag 2035 ,
     twig.config -> auto_reload: true      linea 67
     twig.config -> cache: false           linea  78
 
-Also in sites default you will find an example.settings.local.php file. Duplicate this file and remove the example part. After you have configured these files you need to rebuild the caches. This will speed up you development process.
-Working with Gulp
+Also in sites default you will find an **example.settings.local.php** file. **Duplicate** this file 
 
-    Install [install yarn](https://yarnpkg.com/en/docs/install), see their website for documentation
+and remove the example part. After you have configured these files you need to rebuild the caches. This
+
+ will speed up you development process.
+
+      Working with **Gulp**
+
+    Install yarn[y](https://yarnpkg.com/en/docs/install)
 
     Install the gulp-cli tool globally. Normally, installing a Node.js globally is not recommended, which is why both Gulp and Grunt have created wrapper commands that will allow you to run "gulp" or "grunt" from anywhere, while using the local version of gulp or grunt that is installed in your project. To install gulp's global wrapper, run:
 
