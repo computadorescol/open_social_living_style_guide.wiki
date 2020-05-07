@@ -23,4 +23,4 @@ YARN.
 
 y lo que hizo la autora del post fue , clonar directamente desde https://github.com/goalgorilla/twig-
 
-drupal-filters
+drupal-filters.
