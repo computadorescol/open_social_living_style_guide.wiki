@@ -54,19 +54,54 @@ and remove the example part. After you have configured these files you need to r
 
       Working with **Gulp**
 
-    Install yarn[y](https://yarnpkg.com/en/docs/install)
+    Install yarn at  https://yarnpkg.com/en/docs/install
 
-    Install the gulp-cli tool globally. Normally, installing a Node.js globally is not recommended, which is why both Gulp and Grunt have created wrapper commands that will allow you to run "gulp" or "grunt" from anywhere, while using the local version of gulp or grunt that is installed in your project. To install gulp's global wrapper, run:
+  aqui voy a escribir mis notas de instalar YARN .
 
-    npm install -g gulp-cli
+  https://classic.yarnpkg.com/en/docs
+
+you must install yarn to use it.
+
+version stable   1.22.4
+
+first, configure repository .
+
+`curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
+`echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
+
+luego ,
+
+sudo apt update
+
+sudo apt install yarn
+
+  ahora el PATH  ,
+
+
+    Add this to your profile: **export PATH="$PATH:/opt/yarn-[version]/bin"** 
+
+    In the** terminal, log in and log out for **the changes to take effect
+
+
+
+
+    Install the gulp-cli tool globally. Normally, installing a Node.js globally is not recommended,
+
+ which is why both Gulp and Grunt have created wrapper commands that will allow you to run "gulp" or 
+
+"grunt" from anywhere, while using the local version of gulp or grunt that is installed in your 
+
+project. To install gulp's global wrapper, run:
+
+   ** npm install -g gulp-cli**
 
     The package.json file contains the versions of all the node packages you need. To install them run:
 
-    yarn install
+    **yarn install**
 
     Set the URL used to access the Drupal website under development. Edit your gulpfile.js file and change the options.drupalURL setting:
 
-    options.drupalURL = 'http://localhost';
+    **options.drupalURL = 'http://localhost';**
 
     There are different gulp tasks. What each gulp task does is described in the gulpfile with the task itself. To run a gulp task, type:
 
