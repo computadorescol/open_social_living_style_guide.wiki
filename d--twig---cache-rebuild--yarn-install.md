@@ -5,9 +5,9 @@ esta en cuaderno 21 , pagina 2087  a 2085 ..
 
 en la ruta /html/sites/default
 
-en file default.services.yml
+en file      default.services.yml
 
-linea 39   twig.config 
+   linea 39   twig.config 
 
    linea  58   debug :true 
 
@@ -28,4 +28,12 @@ en folder /sites/default quedó.
 y **save** en sublime text
 
 el cache rebuild , hallé https://drupal.org/node/2598914.."disable d8 caching during develop  "
+
+
+
+
+
+
+
+
 
