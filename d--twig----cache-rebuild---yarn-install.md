@@ -33,7 +33,7 @@ el cache rebuild , hallé https://drupal.org/node/2598914.."disable d8 caching d
 
 pag 2035 , 
 
-       **getting started with your sub-theme**
+       ## **getting started with your sub-theme**
 
 
            Drupal settings
@@ -52,9 +52,11 @@ and remove the example part. After you have configured these files you need to r
 
  will speed up you development process.
 
-      Working with **Gulp**
+      ## Working with **Gulp**
 
-    Install yarn at  https://yarnpkg.com/en/docs/install
+    
+
+primero ,   Install [yarn](https://yarnpkg.com/en/docs/install) at  https://yarnpkg.com/en/docs/install
 
   aqui voy a escribir mis notas de instalar YARN .
 
@@ -71,9 +73,9 @@ first, configure repository .
 
 luego ,
 
-sudo apt update
+            `sudo apt update`
 
-sudo apt install yarn
+           `sudo apt install yarn`
 
   ahora el PATH  ,
 
@@ -82,10 +84,14 @@ sudo apt install yarn
 
     In the** terminal, log in and log out for **the changes to take effect
 
+para verificar si yarn esta funcionando 
+
+         `yarn --version`
 
 
 
-    Install the gulp-cli tool globally. Normally, installing a Node.js globally is not recommended,
+
+    Install the **gulp-cli** tool globally. Normally, installing a Node.js globally is not recommended,
 
  which is why both Gulp and Grunt have created wrapper commands that will allow you to run "gulp" or 
 
