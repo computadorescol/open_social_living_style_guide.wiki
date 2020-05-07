@@ -110,7 +110,11 @@ project. To install gulp's global wrapper, run:
 
     gulp [taskname]
 
+mi apunte ..  aqui es importante revisar mis notas de GULP , en cuaderno 19 pag. 1873 a  1888
 
+donde  para lenar el folder node_modules hay que correr GULP INIT . pag 1887.
+
+y es alli donde va  estar el punto siguiente de  twig filter drupal package
 
 
 
