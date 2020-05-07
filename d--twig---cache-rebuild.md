@@ -25,3 +25,7 @@ queda asi :  settings.local.php
 
 en folder /sites/default quedó.
 
+y **save** en sublime text
+
+el cache rebuild , hallé https://drupal.org/node/2598914.."disable d8 caching during develop  "
+
