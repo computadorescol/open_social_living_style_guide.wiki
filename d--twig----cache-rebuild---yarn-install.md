@@ -1,6 +1,6 @@
-Este es el tercer paso del how-to del readme.md
+Este es el tercer paso del [how-to](https://github.com/computadorescol/open_social_living_style_guide#how-to) del readme.md
 
-esta en cuaderno 21 , pagina 2087  a 2085 ..
+esta en cuaderno 21 , pagina 2087 a 2089 ..
 
 
 en la ruta /html/sites/default
