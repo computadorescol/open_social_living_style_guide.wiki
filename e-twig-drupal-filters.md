@@ -24,3 +24,5 @@ YARN.
 y lo que hizo la autora del post fue , clonar directamente desde https://github.com/goalgorilla/twig-
 
 drupal-filters.
+
+nota.[drupal](https://www.opin.ca/en/article/who-uses-drupal)g.       https://www.opin.ca/en/article/who-uses-drupal
