@@ -197,7 +197,37 @@ y escribo
 
 e inicia la descarga .  ok
 
-listo.
+listo. clonó el repo ..
+
+apunte :   
+
+para mañana ingresar de nuevo y clonar ...es necesario verificar el authentication y cerrar el terminal 
+
+y abrirlo de nuevo.  si no se hace dá error de permissionkey.
+
+**Error: Permission denied (publickey**)
+
+You should verify your connection by typing:
+
+            `$ ssh -T git@github.com`
+
+> Hi username! You've successfully authenticated..
+
+Verify that you have a private key generated and loaded into SSH. If you're using OpenSSH 6.7 or older:
+
+# start the ssh-agent in the background
+
+    `$ eval "$(ssh-agent -s)"`
+
+> Agent pid 59566
+
+    `$ ssh-add -l`
+
+   output :
+
+> 2048 a0:dd:42:3c:5a:9d:e4:2a:21:52:4e:78:07:6e:c8:4d /Users/you/.ssh/id_rsa (RSA
+
+cerrar el terminal y  abrirlo de nuevo.
 
 
 
